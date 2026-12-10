@@ -15,6 +15,6 @@
 
 I'm an undergraduate **Communications and Information Engineering** student at **Zewail City**, with a strong interest in computing, artificial intelligence, and hardware systems.
 
-My experience spans computer architecture, digital signal processing, computer vision, robotics, applied mathematics, and computer graphics. I've also contributed to undergraduate research activities and competitions.
+My experience spans computer vision, digital signal processing, robotics, computer graphics, applied mathematics, and computer architecture. I've also contributed to undergraduate research activities and competitions.
 
 
