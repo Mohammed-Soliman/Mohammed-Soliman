@@ -3,13 +3,17 @@
 
 # Hi, I'm Mohammed Hossam Soliman 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Computer+Architecture+%26+Hardware+Enthusiast;Exploring+Digital+Signal+Processing;Computer+Vision+%26+Robotics+Enthusiast)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Researcher;Computer+Vision+%26+Robotics+Specialist;Visual+Computing+%26+Computer+Graphics+Developer;Digital+Signal+Processing+Engineer;Computer+Architecture+%26+Hardware+Enthusiast)](https://git.io/typing-svg)
+
+
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:s-mohammed.soliman@zewailcity.edu.eg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohossameldeen/)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-1982-0470)
+[![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/mohossameldeen)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/mohossameldeen)
 
 </div>
-
-
----
-
 
 ## 👨‍💻 About Me
 
