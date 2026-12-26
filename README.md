@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Mohammed Hossam Soliman, Communications and Information Engineering at Zewail City. A mosaic of Alexandria's harbour at night, with ships sailing past the lighthouse.">
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Mohammed Hossam Soliman, Communications and Information Engineering at Zewail City. A laser scan of the lighthouse of Alexandria sends signals to a network above a digital sea.">
 </picture>
 
 <br><br>
