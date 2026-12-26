@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Mohammed Hossam Soliman. A single pulse of light splits into six waves: AI and machine learning, vision and robotics, computer graphics, signal processing, applied mathematics, and computer architecture.">
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Mohammed Hossam Soliman, Communications and Information Engineering at Zewail City. An Alexandrian mosaic of a figure in a striped Egyptian headcloth, with the Pharos lighthouse and a ship in the harbour.">
 </picture>
 
 <br><br>
