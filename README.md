@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Mohammed Hossam Soliman, Communications and Information Engineering at Zewail City. An Alexandrian mosaic of a figure in a striped Egyptian headcloth, with the Pharos lighthouse and a ship in the harbour.">
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Mohammed Hossam Soliman, Communications and Information Engineering at Zewail City. A mosaic of Alexandria's harbour at night, with ships sailing past the lighthouse.">
 </picture>
 
 <br><br>
